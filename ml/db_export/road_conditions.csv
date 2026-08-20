@@ -1,0 +1,10 @@
+﻿id,lat,lon,condition,severity,severity_score,width_cm,depth_cm,detection_count,message,image,source,status,detected_at,detected_at_readable,resolved_at,resolved_at_readable,place
+1,,,pothole,CRITICAL,98.2,68.1,23.8,7,7 pothole(s). Emergency intervention needed immediately.,images/detect_1786868895.jpg,camera,OPEN,1786868895,2026-08-16 13:58:15,,,
+2,13.0298,77.5566,flood,CRITICAL,95.0,0.0,25.0,1,Manual report via Browser Emulator. Depth: 25.0cm.,images/report_20260816_142740.jpg,Browser Emulator,OPEN,1786870660,2026-08-16 14:27:40,,,"6th Cross Road, Mathikere, Bengaluru"
+6,,,pothole,CRITICAL,98.2,68.1,23.8,7,7 pothole(s). Emergency intervention needed immediately.,images/detect_1786870912.jpg,camera,OPEN,1786870912,2026-08-16 14:31:52,,,
+7,13.0299,77.5643,pothole,SEVERE,75.0,0.0,12.0,1,Manual report via Quick Dashboard Tap. Depth: 12.0cm.,images/report_20260816_143818.jpg,Quick Dashboard Tap,OPEN,1786871298,2026-08-16 14:38:18,,,"6th Main Road, Aramane Nagara, Bengaluru"
+8,13.0299,77.5643,pothole,SEVERE,75.0,0.0,12.0,1,Manual report via Quick Dashboard Tap. Depth: 12.0cm.,images/report_20260816_143837.jpg,Quick Dashboard Tap,OPEN,1786871320,2026-08-16 14:38:40,,,
+9,13.0299,77.5643,pothole,MEDIUM,45.0,0.0,8.0,1,Manual report via Browser Emulator. Depth: 8.0cm.,images/report_20260816_144019.jpg,Browser Emulator,OPEN,1786871419,2026-08-16 14:40:19,,,
+10,,,pothole,CRITICAL,88.6,49.6,17.4,5,5 pothole(s). Emergency intervention needed immediately.,images/detect_1786871606.jpg,camera,OPEN,1786871606,2026-08-16 14:43:26,,,
+11,,,pothole,CRITICAL,88.6,49.6,17.4,5,5 pothole(s). Emergency intervention needed immediately.,images/detect_1787024849.jpg,camera,OPEN,1787024849,2026-08-18 09:17:29,,,
+12,13.0298,77.565,pothole,CRITICAL,87.7,47.9,16.8,8,8 pothole(s). Emergency intervention needed immediately.,images/detect_1787026624.jpg,camera,OPEN,1787026626,2026-08-18 09:47:06,,,"6th Main Road, Aramane Nagara, Bengaluru"

@@ -1,0 +1,41 @@
+# ── Secrets ────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ── Python ─────────────────────────────────────────
+ml/venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ── Node / frontend ────────────────────────────────
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vercel/
+
+# ── Datasets & generated runs ──────────────────────
+ml/datasets/
+ml/ESP32_images/
+ml/static/
+ml/runs/
+
+# ── SQLite transient + backups ─────────────────────
+*.db-shm
+*.db-wal
+*.db.bak-*
+
+# ── Logs ───────────────────────────────────────────
+*.log
+logs/
+
+# ── Editor / OS ────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

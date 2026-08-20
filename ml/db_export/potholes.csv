@@ -1,0 +1,13 @@
+﻿id,lat,lon,severity,condition,message,image,depth_cm,width_cm,volume_cm3,reports,timestamp,timestamp_readable,expires_at,expires_at_readable
+1,13.089207637439955,77.63412950777875,CRITICAL,pothole,Camera detection: 12 pothole(s). Emergency intervention needed immediately.,images/report_20260531_144208.jpg,31.5,90.0,0.0,10,1782923226,2026-07-01 21:57:06,1782966426,2026-07-02 09:57:06
+2,12.9716,77.5946,SEVERE,pothole,Manual report via Quick Dashboard Tap. Depth: 12.0cm.,images/report_20260531_151935.jpg,12.0,0.0,0.0,1,1780220975,2026-05-31 15:19:35,1780264175,2026-06-01 03:19:35
+3,12.9716,77.5946,MEDIUM,pothole,Manual report via Browser Emulator. Depth: 8.0cm.,images/report_20260614_164839.jpg,8.0,0.0,0.0,1,1781435919,2026-06-14 16:48:39,1781479119,2026-06-15 04:48:39
+4,13.030335795856535,77.56518183735119,SEVERE,pothole,Manual report via Quick Dashboard Tap. Depth: 12.0cm.,images/report_20260619_124814.jpg,12.0,0.0,0.0,1,1781853494,2026-06-19 12:48:14,1781896694,2026-06-20 00:48:14
+5,13.030335795856535,77.56518183735119,SEVERE,pothole,Manual report via Quick Dashboard Tap. Depth: 12.0cm.,images/report_20260619_124815.jpg,12.0,0.0,0.0,1,1781853498,2026-06-19 12:48:18,1781896698,2026-06-20 00:48:18
+6,13.030409332597436,77.56514800243635,MEDIUM,pothole,Manual report via Browser Emulator. Depth: 8.0cm.,images/report_20260619_125208.jpg,8.0,0.0,0.0,1,1781853730,2026-06-19 12:52:10,1781896930,2026-06-20 00:52:10
+7,13.0299,77.5643,MEDIUM,pothole,Manual report via Browser Emulator. Depth: 8.0cm.,images/report_20260816_140848.jpg,8.0,0.0,0.0,1,1786869528,2026-08-16 14:08:48,1786912728,2026-08-17 02:08:48
+8,13.0298,77.5566,CRITICAL,flood,Manual report via Browser Emulator. Depth: 25.0cm.,images/report_20260816_142740.jpg,25.0,0.0,0.0,1,1786870660,2026-08-16 14:27:40,1786913860,2026-08-17 02:27:40
+9,13.0299,77.5643,SEVERE,pothole,Manual report via Quick Dashboard Tap. Depth: 12.0cm.,images/report_20260816_143818.jpg,12.0,0.0,0.0,1,1786871298,2026-08-16 14:38:18,1786914498,2026-08-17 02:38:18
+10,13.0299,77.5643,SEVERE,pothole,Manual report via Quick Dashboard Tap. Depth: 12.0cm.,images/report_20260816_143837.jpg,12.0,0.0,0.0,1,1786871320,2026-08-16 14:38:40,1786914520,2026-08-17 02:38:40
+11,13.0299,77.5643,MEDIUM,pothole,Manual report via Browser Emulator. Depth: 8.0cm.,images/report_20260816_144019.jpg,8.0,0.0,0.0,1,1786871419,2026-08-16 14:40:19,1786914619,2026-08-17 02:40:19
+12,13.0298,77.565,CRITICAL,pothole,Camera detection: 8 pothole(s). Emergency intervention needed immediately.,images/detect_1787026624.jpg,16.8,47.9,30270.0,1,1787026626,2026-08-18 09:47:06,1787069826,2026-08-18 21:47:06

@@ -1,0 +1,70 @@
+{
+  "Route A\n(Direct via Tumkur Rd)": {
+    "SEVERE": 2,
+    "MEDIUM": 1,
+    "total": 3,
+    "details": [
+      {
+        "lat": 13.030335795856535,
+        "lon": 77.56518183735119,
+        "type": "pothole",
+        "severity": "SEVERE",
+        "depth_cm": 12.0,
+        "source": "potholes table",
+        "dist_to_route_m": 941.2
+      },
+      {
+        "lat": 13.030335795856535,
+        "lon": 77.56518183735119,
+        "type": "pothole",
+        "severity": "SEVERE",
+        "depth_cm": 12.0,
+        "source": "potholes table",
+        "dist_to_route_m": 941.2
+      },
+      {
+        "lat": 13.030409332597436,
+        "lon": 77.56514800243635,
+        "type": "pothole",
+        "severity": "MEDIUM",
+        "depth_cm": 8.0,
+        "source": "potholes table",
+        "dist_to_route_m": 943.9
+      }
+    ]
+  },
+  "Route B\n(Detour via Hebbal/ORR)": {
+    "SEVERE": 2,
+    "MEDIUM": 1,
+    "total": 3,
+    "details": [
+      {
+        "lat": 13.030335795856535,
+        "lon": 77.56518183735119,
+        "type": "pothole",
+        "severity": "SEVERE",
+        "depth_cm": 12.0,
+        "source": "potholes table",
+        "dist_to_route_m": 941.2
+      },
+      {
+        "lat": 13.030335795856535,
+        "lon": 77.56518183735119,
+        "type": "pothole",
+        "severity": "SEVERE",
+        "depth_cm": 12.0,
+        "source": "potholes table",
+        "dist_to_route_m": 941.2
+      },
+      {
+        "lat": 13.030409332597436,
+        "lon": 77.56514800243635,
+        "type": "pothole",
+        "severity": "MEDIUM",
+        "depth_cm": 8.0,
+        "source": "potholes table",
+        "dist_to_route_m": 943.9
+      }
+    ]
+  }
+}

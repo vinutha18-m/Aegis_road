@@ -1,0 +1,9 @@
+﻿id,place,lat,lon,detected_at,detected_at_readable,condition,severity,severity_score,width_cm,depth_cm,volume_litres,repair_timeline,recommendation,assigned_to,assigned_at,assigned_at_readable,status,image
+1,"6th Main Road, Aramane Nagara, Bengaluru",13.0298,77.565,1787026626,2026-08-18 09:47:06,pothole,HIGH,82.1,41.0,14.3,18.88,Within 1 week,Urgent repair required.,,,,UNASSIGNED,images/detect_1787026624.jpg
+2,"6th Main Road, Aramane Nagara, Bengaluru",13.0298,77.565,1787026626,2026-08-18 09:47:06,pothole,LOW,29.0,8.4,2.9,0.16,Within 3 months,Monitor and schedule routine maintenance.,,,,UNASSIGNED,images/detect_1787026624.jpg
+3,"6th Main Road, Aramane Nagara, Bengaluru",13.0298,77.565,1787026626,2026-08-18 09:47:06,pothole,LOW,28.0,8.1,2.8,0.14,Within 3 months,Monitor and schedule routine maintenance.,,,,UNASSIGNED,images/detect_1787026624.jpg
+4,"6th Main Road, Aramane Nagara, Bengaluru",13.0298,77.565,1787026626,2026-08-18 09:47:06,pothole,MEDIUM,50.4,18.3,6.4,1.68,2–4 weeks,Schedule repair in next maintenance cycle.,,,,UNASSIGNED,images/detect_1787026624.jpg
+5,"6th Main Road, Aramane Nagara, Bengaluru",13.0298,77.565,1787026626,2026-08-18 09:47:06,pothole,CRITICAL,87.7,47.9,16.8,30.27,Within 24 hours,Emergency intervention needed immediately.,,,,UNASSIGNED,images/detect_1787026624.jpg
+6,"6th Main Road, Aramane Nagara, Bengaluru",13.0298,77.565,1787026626,2026-08-18 09:47:06,pothole,HIGH,70.2,31.2,10.9,8.33,Within 1 week,Urgent repair required.,,,,UNASSIGNED,images/detect_1787026624.jpg
+7,"6th Main Road, Aramane Nagara, Bengaluru",13.0298,77.565,1787026626,2026-08-18 09:47:06,pothole,LOW,16.0,4.7,1.6,0.03,Within 3 months,Monitor and schedule routine maintenance.,,,,UNASSIGNED,images/detect_1787026624.jpg
+8,"6th Main Road, Aramane Nagara, Bengaluru",13.0298,77.565,1787026626,2026-08-18 09:47:06,pothole,LOW,19.0,5.5,1.9,0.05,Within 3 months,Monitor and schedule routine maintenance.,,,,UNASSIGNED,images/detect_1787026624.jpg
